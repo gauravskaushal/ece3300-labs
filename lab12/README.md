@@ -59,3 +59,13 @@ length of one 10-bit frame at 9600 baud. In Vivado use **Run All** (about 5 ms s
 3085755000: terminal received 'S' (hex 53)
 4127355000: terminal received ' ' (hex 20)
 ```
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `morse_terminal` | 0 | 0 | 0 |
+
+No warnings came up, so nothing had to be resolved.
