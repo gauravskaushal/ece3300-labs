@@ -86,3 +86,13 @@ C (−·−·), a word gap, then S (···) and a word gap, with nominal Morse t
 The decoder was also run against 200 random letters with every duration varied by up to ±30 %:
 all 527 dots and dashes were classified correctly. The full Part 2 system was simulated with
 bouncing button presses and filled the shift register and counter as in the lab diagram.
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `morse_application` | 0 | 0 | 0 |
+
+No warnings came up, so nothing had to be resolved.
