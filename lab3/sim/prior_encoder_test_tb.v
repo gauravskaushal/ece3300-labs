@@ -9,7 +9,6 @@ module prior_encoder_test_tb;
     wire [15:14] LED;
 
     integer i, errors;
-    reg [3:0] expected;
 
     prior_encoder_test uut (
         .SW(SW),
