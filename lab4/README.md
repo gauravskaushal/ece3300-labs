@@ -98,6 +98,16 @@ PASS  reset clears to 0
 ALL TESTS PASSED
 ```
 
+### Vivado simulator screenshots
+
+`reg_file_tb`: writes all 128 rows and reads them back, then runs the WE = 0 and clock-edge checks at the end:
+
+![sim_reg_file_wave.png](images/sim_reg_file_wave.png)
+
+`accumulator_tb`: SW changes for each add/subtract step and `sseg` follows the running total:
+
+![sim_accumulator_wave.png](images/sim_accumulator_wave.png)
+
 ## Synthesis warnings
 
 Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
