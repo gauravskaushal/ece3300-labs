@@ -15,6 +15,7 @@ seven-segment converter, multiplexer) and the Lab 2 calculator.
 |---|---|
 | `src/` | `prior_encoder_test.v`, `first_sseg_driver.v`, `first_sseg_driver_test.v`, `simple_calc_first_sseg.v` (written for this lab); `lab2_calc.v` (Lab 2 calculator and its submodules); `priority_encoder_generic.v`, `decoder_generic.v`, `hex2sseg.v`, `mux_4x1_nbit.v` (starter code, unchanged) |
 | `sim/` | One testbench per part |
+| `images/` | Block and state diagrams |
 | `constraints/` | `lab3.xdc` – one file for all three parts |
 
 ## Design
@@ -41,6 +42,20 @@ time-multiplexed display driver (Lab 5).
 
 **Board I/O.** All three tops share the same port list (`SW[15:0]`, `sseg`, `AN`, `DP`,
 `LED[15:14]`; unused outputs are tied off), so a single constraints file serves every part.
+
+## Diagrams
+
+**Part 1 – prior_encoder_test**
+
+![Part 1 – prior_encoder_test](images/part1_block_diagram.png)
+
+**Part 2 – first_sseg_driver and its test system**
+
+![Part 2 – first_sseg_driver and its test system](images/part2_block_diagram.png)
+
+**Part 3 – simple_calc_first_sseg**
+
+![Part 3 – simple_calc_first_sseg](images/part3_block_diagram.png)
 
 ## Modeling style
 
