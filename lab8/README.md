@@ -67,6 +67,12 @@ The full system (with the real debouncers, shortened by `defparam`) was also sim
 bouncing button presses: three entries, a pedestrian, an exit, a back-out and an exit at zero
 gave a final count of 2 with no extra pulses.
 
+### Vivado simulator screenshots
+
+`parking_lot_fsm_tb`: sensors `a`/`b` for the five sequences. Single-clock pulses: `car_enter` at about 100 ns, `car_exit` at about 220 ns, `car_enter` at about 590 ns. The pedestrian and back-out sequences give no pulse:
+
+![sim_parking_lot_fsm_wave.png](images/sim_parking_lot_fsm_wave.png)
+
 ## Synthesis warnings
 
 Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
