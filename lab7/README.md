@@ -160,3 +160,15 @@ x = 0   y = 1
 
 All three FSMs were also checked against a reference model on thousands of random inputs
 (no mismatches).
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `dual_sequence_detector` | 0 | 0 | 0 |
+| `even_odd_conseq00` | 0 | 0 | 0 |
+| `conseq_sequence` | 0 | 0 | 0 |
+
+Each detector was synthesized as its own top module. Lab 7 has no board demo, so there is no constraints file and no implementation run. No warnings came up, so nothing had to be resolved.
