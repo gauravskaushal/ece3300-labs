@@ -66,3 +66,16 @@ PASS  display = 00.00.00
 PASS  display = 00.00.00
 ALL TESTS PASSED
 ```
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `stopwatch` | 0 | 0 | 1 |
+
+```
+WARNING: [Synth 8-6901] identifier 'BITS' is used before its declaration [mod_counter_parameter.v:8]
+```
+`mod_counter_parameter.v` is starter code. It uses `BITS` for the width of the `Q` port, but declares `BITS` (`$clog2(FINAL_VALUE)`) inside the module body, after the port list. Vivado still works out the width correctly: the simulation shows every digit counting through its full range. So this is a warning about coding style, not a functional problem. The starter file was left unchanged so that it stays the same as the course version.
