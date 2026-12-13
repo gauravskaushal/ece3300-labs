@@ -17,6 +17,7 @@ pushed into a FIFO.
 |---|---|
 | `src/` | `synch_rom.v`, `fifo.v`, `morse_to_ascii.v` (written for this lab); `morse_decoder.v` (Lab 10); `shift_register.v` (Lab 10 + `clear` input); `sseg_driver.v`, `mux_8x1_6bit.v`, `udl_counter.v` (earlier labs); `button.v` (starter + `wire synch_noisy;`); `moore_edge_detector.v`, `synchronizer.v`, `debouncer_delayed.v`, `debouncer_delayed_fsm.v`, `timer_parameter.v`, `decoder_generic.v`, `hex2sseg.v` (starter, unchanged) |
 | `sim/` | `morse_to_ascii_tb.v` |
+| `images/` | Block and state diagrams |
 | `constraints/` | `lab11.xdc` |
 
 ## Design
@@ -40,6 +41,12 @@ FIFO.
 - **FIFO: 16 × 8**, first-word-fall-through (`dout` always shows the oldest character).
 - **Unit length 150 ms** (`UNIT = 14_999_999`) instead of 50 ms, so letters can be keyed
   comfortably by hand: dot < 0.3 s, dash ≥ 0.3 s, letter gap 0.3 s, word gap 0.75 s.
+
+## Diagrams
+
+**Block diagram – morse_to_ascii**
+
+![Block diagram – morse_to_ascii](images/morse_to_ascii_block_diagram.png)
 
 ## Modeling style
 
