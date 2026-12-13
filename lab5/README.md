@@ -101,6 +101,20 @@ PASS  reset: display = 0
 ALL TESTS PASSED
 ```
 
+### Vivado simulator screenshots
+
+`first_sseg_driver_test_tb`: `AN` scans the eight digits. The testbench's `shown` array fills in one digit at a time (X = not yet seen):
+
+![sim_first_sseg_driver_test_wave.png](images/sim_first_sseg_driver_test_wave.png)
+
+`sseg_driver_test_tb`: each SW pattern, with the enabled digits (`lit`) and decimal points (`dots`) the testbench saw:
+
+![sim_sseg_driver_test_wave.png](images/sim_sseg_driver_test_wave.png)
+
+`counter_application_tb`: load, count up/down and wrap-around. `value` is the number decoded from the display:
+
+![sim_counter_application_wave.png](images/sim_counter_application_wave.png)
+
 ## Synthesis warnings
 
 Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
