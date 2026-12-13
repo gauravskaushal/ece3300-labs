@@ -87,6 +87,12 @@ The decoder was also run against 200 random letters with every duration varied b
 all 527 dots and dashes were classified correctly. The full Part 2 system was simulated with
 bouncing button presses and filled the shift register and counter as in the lab diagram.
 
+### Vivado simulator screenshots
+
+`morse_decoder_tb`: button `b` presses produce `dot`/`dash` pulses, then letter-gap (`lg`) and word-gap (`wg`) pulses:
+
+![sim_morse_decoder_wave.png](images/sim_morse_decoder_wave.png)
+
 ## Synthesis warnings
 
 Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
