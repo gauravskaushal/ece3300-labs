@@ -66,3 +66,13 @@ car_enter, at the ends of sequences 1, 2 and 5.
 The full system (with the real debouncers, shortened by `defparam`) was also simulated with
 bouncing button presses: three entries, a pedestrian, an exit, a back-out and an exit at zero
 gave a final count of 2 with no extra pulses.
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `parking_lot_counter` | 0 | 0 | 0 |
+
+No warnings came up, so nothing had to be resolved.
