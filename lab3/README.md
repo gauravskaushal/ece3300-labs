@@ -125,6 +125,20 @@ PASS  op = 01  X = 7  Y = 7  shows 0  LED15 = 0  LED14 = 1
 ALL TESTS PASSED
 ```
 
+### Vivado simulator screenshots
+
+`prior_encoder_test_tb`: each switch from SW0 to SW15 in turn, then mixed patterns; `sseg` changes to the code for the highest switch that is on:
+
+![sim_prior_encoder_test_wave.png](images/sim_prior_encoder_test_wave.png)
+
+`first_sseg_driver_test_tb`: X = 0–7 selects one anode at a time (`AN`) and shows that digit:
+
+![sim_first_sseg_driver_test_wave.png](images/sim_first_sseg_driver_test_wave.png)
+
+`simple_calc_first_sseg_tb`: the testbench decodes the three digits (`hundreds`, `tens`, `ones`) for each operation. They are X until the first check:
+
+![sim_simple_calc_first_sseg_wave.png](images/sim_simple_calc_first_sseg_wave.png)
+
 ## Synthesis warnings
 
 Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
