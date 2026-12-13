@@ -83,3 +83,13 @@ inserted = 30  change = 5  dispense = 1  r5 = 1  r10 = 0  r20 = 0
 
 The full system (debounced buttons shortened by `defparam`) was also simulated, including a
 coin pressed while dispensing, which is correctly ignored.
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `vending_machine` | 0 | 0 | 0 |
+
+No warnings came up, so nothing had to be resolved.
