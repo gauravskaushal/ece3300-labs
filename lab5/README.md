@@ -100,3 +100,15 @@ PASS  up+down together: display = 7
 PASS  reset: display = 0
 ALL TESTS PASSED
 ```
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `first_sseg_driver_test` | 0 | 0 | 0 |
+| `sseg_driver_test` | 0 | 0 | 0 |
+| `counter_application` | 0 | 0 | 0 |
+
+No warnings came up, so nothing had to be resolved.
