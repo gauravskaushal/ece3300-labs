@@ -12,6 +12,7 @@
 |---|---|
 | `src/` | `first_sseg_driver_test.v`, `mux_8x1_6bit.v`, `sseg_driver.v`, `sseg_driver_test.v`, `counter_application.v` (written for this lab); `first_sseg_driver.v`, `bin2bcd.v`, `add_3.v` (from earlier labs); `button.v` (modified, as in Lab 4); `timer_parameter.v`, `udl_counter.v`, `decoder_generic.v`, `hex2sseg.v` (starter, unchanged) |
 | `sim/` | One testbench per part |
+| `images/` | Block and state diagrams |
 | `constraints/` | `lab5.xdc` – shared by all three parts |
 
 ## Design
@@ -31,6 +32,24 @@ off) and bit 0 goes straight to the active-low DP pin.
 `up = up_pulse & ~down_pulse` (Down wins if both are pressed), `enable = up_pulse | down_pulse |
 btnC`, and Center loads SW7–0. Load does not need edge detection because loading the same value
 repeatedly is harmless. `bin2bcd` converts the 8-bit count for digits 2–0.
+
+## Diagrams
+
+**Part 1 – first_sseg_driver_test**
+
+![Part 1 – first_sseg_driver_test](images/part1_block_diagram.png)
+
+**Part 2 – sseg_driver**
+
+![Part 2 – sseg_driver](images/sseg_driver_block_diagram.png)
+
+**Part 2 – sseg_driver_test**
+
+![Part 2 – sseg_driver_test](images/part2_test_block_diagram.png)
+
+**Part 3 – counter_application**
+
+![Part 3 – counter_application](images/part3_block_diagram.png)
 
 ## Modeling style
 
