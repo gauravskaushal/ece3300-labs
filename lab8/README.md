@@ -10,6 +10,7 @@ that back out are ignored. LED1/LED0 show a/b.
 |---|---|
 | `src/` | `parking_lot_fsm.v`, `parking_lot_counter.v` (written for this lab); `sseg_driver.v`, `mux_8x1_6bit.v`, `bin2bcd.v`, `add_3.v` (from earlier labs); `debouncer_delayed.v`, `debouncer_delayed_fsm.v`, `timer_parameter.v`, `udl_counter.v`, `decoder_generic.v`, `hex2sseg.v` (starter, unchanged) |
 | `sim/` | `parking_lot_fsm_tb.v` |
+| `images/` | Block and state diagrams |
 | `constraints/` | `lab8.xdc` |
 
 ## Design
@@ -33,6 +34,16 @@ that back out are ignored. LED1/LED0 show a/b.
 | EXIT1 | IDLE | IDLE | EXIT2 | EXIT1 |
 | EXIT2 | IDLE | EXIT3 | EXIT2 | EXIT1 |
 | EXIT3 | IDLE, **car_exit = 1** | EXIT3 | EXIT2 | IDLE |
+
+## Diagrams
+
+**State diagram – parking_lot_fsm**
+
+![State diagram – parking_lot_fsm](images/parking_lot_fsm_state_diagram.png)
+
+**Block diagram – parking_lot_counter**
+
+![Block diagram – parking_lot_counter](images/parking_lot_counter_block_diagram.png)
 
 ## Modeling style
 
