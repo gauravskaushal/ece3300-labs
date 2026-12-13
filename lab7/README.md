@@ -161,6 +161,20 @@ x = 0   y = 1
 All three FSMs were also checked against a reference model on thousands of random inputs
 (no mismatches).
 
+### Vivado simulator screenshots
+
+`dual_sequence_detector_tb` (Mealy):
+
+![sim_dual_sequence_detector_wave.png](images/sim_dual_sequence_detector_wave.png)
+
+`even_odd_conseq00_tb` (Moore):
+
+![sim_even_odd_conseq00_wave.png](images/sim_even_odd_conseq00_wave.png)
+
+`conseq_sequence_tb` (Moore):
+
+![sim_conseq_sequence_wave.png](images/sim_conseq_sequence_wave.png)
+
 ## Synthesis warnings
 
 Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
