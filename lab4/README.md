@@ -40,7 +40,7 @@ CPU RESET (`btn_reset_n`) clears it.
 
 **Flip-flop count (Part 1 question).** 512 come from the register file (128 × 4); the two 7-bit
 address registers add 14 and the button circuit adds 21 (18-bit counter + 3-bit shift register),
-about 547 in total. The exact figure is taken from Vivado's utilization report.
+547 in total. Vivado's utilization report confirms 547 flip-flops (see Synthesis warnings below).
 
 ## Diagrams
 
@@ -97,3 +97,22 @@ PASS  value holds at 2 with no press
 PASS  reset clears to 0
 ALL TESTS PASSED
 ```
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `reg_file_application` | 0 | 0 | 0 |
+| `accumulator` | 0 | 0 | 3 |
+
+`accumulator` gives three warnings, all from the same line (`accumulator.v:23`):
+```
+WARNING: [Synth 8-7071] port 'c_out' of module 'adder_subtractor' is unconnected for instance 'AS'
+WARNING: [Synth 8-7071] port 'overflow' of module 'adder_subtractor' is unconnected for instance 'AS'
+WARNING: [Synth 8-7023] instance 'AS' of module 'adder_subtractor' has 6 connections declared, but only 4 given
+```
+The starter `adder_subtractor` has carry-out and overflow outputs, but the accumulator only shows a 4-bit result that wraps around, so those two outputs are left unconnected on purpose. Vivado just removes the unused logic. These warnings were left as they are because they are expected and change nothing.
+
+**Utilization (`reg_file_application`):** 547 slice registers (all flip-flops) and 545 slice LUTs, taken from Vivado's `report_utilization`. 547 is the estimate above exactly.
