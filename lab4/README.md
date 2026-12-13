@@ -11,6 +11,7 @@
 |---|---|
 | `src/` | `reg_file.v`, `reg_file_application.v`, `accumulator.v` (written for this lab); `button.v`, `simple_register_load.v` (starter, modified – see below); `adder_subtractor.v`, `rca_nbit.v`, `full_adder.v`, `half_adder.v`, `decoder_generic.v`, `hex2sseg.v` (starter, unchanged) |
 | `sim/` | `reg_file_tb.v`, `accumulator_tb.v` |
+| `images/` | Block and state diagrams |
 | `constraints/` | `lab4.xdc` – shared by both parts |
 
 ## Design
@@ -40,6 +41,20 @@ CPU RESET (`btn_reset_n`) clears it.
 **Flip-flop count (Part 1 question).** 512 come from the register file (128 × 4); the two 7-bit
 address registers add 14 and the button circuit adds 21 (18-bit counter + 3-bit shift register),
 about 547 in total. The exact figure is taken from Vivado's utilization report.
+
+## Diagrams
+
+**reg_file (decoders, registers and tri-state read bus)**
+
+![reg_file (decoders, registers and tri-state read bus)](images/reg_file_block_diagram.png)
+
+**Part 1 – reg_file_application**
+
+![Part 1 – reg_file_application](images/reg_file_application_block_diagram.png)
+
+**Part 2 – accumulator**
+
+![Part 2 – accumulator](images/accumulator_block_diagram.png)
 
 ## Modeling style
 
