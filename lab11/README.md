@@ -69,6 +69,16 @@ FIFO output:    (hex 20)
 
 A longer run keying "SOS ABC10 Z" with bouncing button presses produced exactly that text.
 
+### Vivado simulator screenshots
+
+`morse_to_ascii_tb`: button presses for S O S, top-level signals:
+
+![sim_morse_to_ascii_wave.png](images/sim_morse_to_ascii_wave.png)
+
+Vivado Tcl console: the characters read out of the FIFO:
+
+![sim_console.png](images/sim_console.png)
+
 ## Synthesis warnings
 
 Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
