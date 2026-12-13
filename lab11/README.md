@@ -68,3 +68,13 @@ FIFO output:    (hex 20)
 ```
 
 A longer run keying "SOS ABC10 Z" with bouncing button presses produced exactly that text.
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `morse_to_ascii` | 0 | 0 | 0 |
+
+No warnings came up, so nothing had to be resolved.
