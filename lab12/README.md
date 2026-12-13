@@ -60,6 +60,16 @@ length of one 10-bit frame at 9600 baud. In Vivado use **Run All** (about 5 ms s
 4127355000: terminal received ' ' (hex 20)
 ```
 
+### Vivado simulator screenshots
+
+`morse_terminal_tb`: `UART_TX` sends a frame for each character. `received` is the byte decoded by the testbench's UART receiver (53, 4f, 53, 20 = "SOS "):
+
+![sim_morse_terminal_wave.png](images/sim_morse_terminal_wave.png)
+
+Vivado Tcl console: the bytes the terminal received:
+
+![sim_console.png](images/sim_console.png)
+
 ## Synthesis warnings
 
 Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
