@@ -25,6 +25,7 @@ labN/
 ├── README.md       design description, modeling style, simulation results
 ├── src/            design sources (.v)
 ├── sim/            testbenches (*_tb.v)
+├── images/         block and state diagrams
 └── constraints/    labN.xdc (pin assignments; not used in Lab 7)
 ```
 
