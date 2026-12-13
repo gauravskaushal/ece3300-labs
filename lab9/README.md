@@ -18,6 +18,7 @@ change.
 |---|---|
 | `src/` | `vending_fsm.v`, `vending_machine.v` (written for this lab); `sseg_driver.v`, `mux_8x1_6bit.v`, `udl_counter.v` (from earlier labs); `button.v`, `edge_detector.v`, `debouncer_delayed.v`, `debouncer_delayed_fsm.v`, `timer_parameter.v`, `decoder_generic.v`, `hex2sseg.v` (starter, unchanged) |
 | `sim/` | `vending_fsm_tb.v` |
+| `images/` | Block and state diagrams |
 | `constraints/` | `lab9.xdc` |
 
 ## Design
@@ -46,6 +47,16 @@ the top splits them into tens and ones with `/ 10` and `% 10`.
 
 **Inputs.** Each button uses the starter `button` (debouncer + edge detector), giving one
 pulse per press.
+
+## Diagrams
+
+**State diagram – vending_fsm**
+
+![State diagram – vending_fsm](images/vending_fsm_state_diagram.png)
+
+**Block diagram – vending_machine**
+
+![Block diagram – vending_machine](images/vending_machine_block_diagram.png)
 
 ## Modeling style
 
