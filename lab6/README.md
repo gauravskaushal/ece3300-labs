@@ -67,6 +67,12 @@ PASS  display = 00.00.00
 ALL TESTS PASSED
 ```
 
+### Vivado simulator screenshots
+
+`stopwatch_tb` output in the Vivado Tcl console. The waveform covers 36 ms of 100 MHz clock, so it is too dense to read and the printed checks are shown instead:
+
+![sim_console.png](images/sim_console.png)
+
 ## Synthesis warnings
 
 Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
