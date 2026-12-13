@@ -9,6 +9,7 @@ rightmost digits. Center button = start / pause / resume, CPU RESET = clear.
 |---|---|
 | `src/` | `stopwatch.v` (written for this lab); `sseg_driver.v`, `mux_8x1_6bit.v` (from Lab 5); `button.v` (modified, as in Lab 4); `BCD_counter.v`, `mod_counter_parameter.v`, `timer_parameter.v`, `udl_counter.v`, `decoder_generic.v`, `hex2sseg.v` (starter, unchanged) |
 | `sim/` | `stopwatch_tb.v` |
+| `images/` | Block and state diagrams |
 | `constraints/` | `lab6.xdc` |
 
 ## Design
@@ -26,6 +27,12 @@ rightmost digits. Center button = start / pause / resume, CPU RESET = clear.
   After 59:59.99 it wraps to 00:00.00.
 - **Display.** `sseg_driver` digits 5–0 show M1 M0 S1 S0 F1 F0; the decimal points after M0 and
   S0 give the MM.SS.FF format.
+
+## Diagrams
+
+**stopwatch**
+
+![stopwatch](images/stopwatch_block_diagram.png)
 
 ## Modeling style
 
