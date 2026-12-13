@@ -60,5 +60,6 @@ module vending_fsm_tb;
         dime; dime; dime; take;
 
         $stop;
+        $finish;
     end
 endmodule

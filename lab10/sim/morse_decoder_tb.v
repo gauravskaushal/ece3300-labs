@@ -55,5 +55,6 @@ module morse_decoder_tb;
         send_dot; send_dot; send_dot; word_gap;
 
         $stop;
+        $finish;
     end
 endmodule

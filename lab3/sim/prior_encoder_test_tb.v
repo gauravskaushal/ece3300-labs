@@ -74,5 +74,6 @@ module prior_encoder_test_tb;
         else
             $display("%0d TESTS FAILED", errors);
         $stop;
+        $finish;
     end
 endmodule

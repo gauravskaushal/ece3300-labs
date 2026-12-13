@@ -75,5 +75,6 @@ module morse_terminal_tb;
 
         #(5_000_000);
         $stop;
+        $finish;
     end
 endmodule

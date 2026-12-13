@@ -64,5 +64,6 @@ module morse_to_ascii_tb;
             read_one;
 
         $stop;
+        $finish;
     end
 endmodule

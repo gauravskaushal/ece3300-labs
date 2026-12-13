@@ -38,5 +38,6 @@ module conseq_sequence_tb;
         end
 
         $stop;
+        $finish;
     end
 endmodule

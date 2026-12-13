@@ -38,5 +38,6 @@ module dual_sequence_detector_tb;
         end
 
         $stop;
+        $finish;
     end
 endmodule

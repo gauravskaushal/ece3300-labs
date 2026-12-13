@@ -96,5 +96,6 @@ module reg_file_tb;
         else
             $display("%0d TESTS FAILED", errors);
         $stop;
+        $finish;
     end
 endmodule

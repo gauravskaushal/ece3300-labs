@@ -38,5 +38,6 @@ module even_odd_conseq00_tb;
         end
 
         $stop;
+        $finish;
     end
 endmodule

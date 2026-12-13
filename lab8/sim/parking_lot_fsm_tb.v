@@ -49,5 +49,6 @@ module parking_lot_fsm_tb;
         sensors(2'b01); sensors(2'b00);
 
         $stop;
+        $finish;
     end
 endmodule

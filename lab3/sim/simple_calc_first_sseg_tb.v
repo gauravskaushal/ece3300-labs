@@ -72,5 +72,6 @@ module simple_calc_first_sseg_tb;
         else
             $display("%0d TESTS FAILED", errors);
         $stop;
+        $finish;
     end
 endmodule
