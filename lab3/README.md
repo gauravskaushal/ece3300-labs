@@ -124,3 +124,15 @@ PASS  op = 01  X = 4  Y = 9  shows 5  LED15 = 1  LED14 = 0
 PASS  op = 01  X = 7  Y = 7  shows 0  LED15 = 0  LED14 = 1
 ALL TESTS PASSED
 ```
+
+## Synthesis warnings
+
+Every design was synthesized in Vivado 2020.2 for the `xc7a100tcsg324-1`, and every testbench was also run in the Vivado simulator (xsim). xsim printed the same output shown above.
+
+| Top module | Errors | Critical warnings | Warnings |
+|---|---|---|---|
+| `prior_encoder_test` | 0 | 0 | 0 |
+| `first_sseg_driver_test` | 0 | 0 | 0 |
+| `simple_calc_first_sseg` | 0 | 0 | 0 |
+
+No warnings came up, so nothing had to be resolved.
