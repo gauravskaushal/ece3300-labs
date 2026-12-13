@@ -16,6 +16,7 @@ is sent over the board's USB-UART to a terminal on the PC (9600 baud, 8N1).
 |---|---|
 | `src/` | `morse_terminal.v` (written for this lab); `uart.v` (starter, FIFO IP replaced – see below); `uart_tx.v`, `uart_rx.v`, `timer_input.v` (starter, unchanged); all Lab 11 modules |
 | `sim/` | `morse_terminal_tb.v` |
+| `images/` | Block and state diagrams |
 | `constraints/` | `lab12.xdc` |
 
 ## Design
@@ -30,6 +31,16 @@ is sent over the board's USB-UART to a terminal on the PC (9600 baud, 8N1).
 **Change to the starter `uart.v`.** The starter instantiated Vivado's `fifo_generator_0` IP.
 It was replaced by the Lab 11 `fifo` module (same role and connections, first-word-fall-through),
 so the project builds without generating IP.
+
+## Diagrams
+
+**Block diagram – morse_terminal**
+
+![Block diagram – morse_terminal](images/morse_terminal_block_diagram.png)
+
+**Transmit path inside uart**
+
+![Transmit path inside uart](images/uart_tx_path_block_diagram.png)
 
 ## Modeling style
 
