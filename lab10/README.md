@@ -14,6 +14,7 @@ digits = symbols (0 = dot, 1 = dash, newest on the right).
 |---|---|
 | `src/` | `morse_decoder.v`, `shift_register.v`, `morse_application.v` (written for this lab); `sseg_driver.v`, `mux_8x1_6bit.v` (from Lab 5); `button.v` (starter + missing `wire synch_noisy;` declaration added); `synchronizer.v`, `edge_detector.v`, `debouncer_delayed.v`, `debouncer_delayed_fsm.v`, `timer_parameter.v`, `udl_counter.v`, `decoder_generic.v`, `hex2sseg.v` (starter, unchanged) |
 | `sim/` | `morse_decoder_tb.v` |
+| `images/` | Block and state diagrams |
 | `constraints/` | `lab10.xdc` |
 
 ## Design
@@ -37,6 +38,16 @@ used instead. Every output is a one-clock pulse.
 **`morse_application`.** Implements the lab's Part 2 diagram: `shift = dot ^ dash`,
 `SI = dash`, a 5-bit shift register, and a 3-bit `udl_counter` enabled by `shift` that loads 0
 when its value is 5. The button's `debounced` level is the decoder input `b`.
+
+## Diagrams
+
+**State diagram – morse_decoder**
+
+![State diagram – morse_decoder](images/morse_decoder_state_diagram.png)
+
+**Block diagram – morse_application (Part 2)**
+
+![Block diagram – morse_application (Part 2)](images/morse_application_block_diagram.png)
 
 ## Modeling style
 
