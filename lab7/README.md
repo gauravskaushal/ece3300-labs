@@ -14,6 +14,7 @@ Simulation-only lab (no board demo).
 |---|---|
 | `src/` | The three FSMs |
 | `sim/` | One testbench per FSM |
+| `images/` | State diagrams |
 
 ## Design
 
@@ -55,6 +56,20 @@ y = 1 in the two "3+" states.
 | ZERO1 | ZERO2 | ONE1 | 0 |
 | ZERO2 | ZERO3 | ONE1 | 0 |
 | ZERO3 | ZERO3 | ONE1 | **1** |
+
+## Diagrams
+
+**dual_sequence_detector**
+
+![dual_sequence_detector](images/dual_sequence_detector_state_diagram.png)
+
+**even_odd_conseq00**
+
+![even_odd_conseq00](images/even_odd_conseq00_state_diagram.png)
+
+**conseq_sequence**
+
+![conseq_sequence](images/conseq_sequence_state_diagram.png)
 
 ## Modeling style
 
